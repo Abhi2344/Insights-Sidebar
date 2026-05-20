@@ -1,0 +1,10 @@
+{
+  "name": "insights-view",
+  "doctype": "Page",
+  "title": "Insights View",
+  "module": "Dynamic Insights",
+  "standard": "Yes",
+  "custom": 0,
+  "icon": "fa fa-bar-chart",
+  "hide_toolbar": 0
+}

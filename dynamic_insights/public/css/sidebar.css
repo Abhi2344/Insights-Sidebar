@@ -1,0 +1,8 @@
+.insights-dashboard-wrapper {
+    padding: 0;
+    overflow: hidden;
+}
+
+.insights-link {
+    cursor: pointer;
+}
